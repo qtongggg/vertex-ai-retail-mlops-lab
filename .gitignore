@@ -1,0 +1,22 @@
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Secrets & environment config
+.env
+**/.env
+*.json.key
+*credentials*.json
+
+# ADK & generated artifacts
+**/.adk/
+pipeline.json
+models/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
